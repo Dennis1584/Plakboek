@@ -6,20 +6,20 @@
     <description>Updates voor Plakboek</description>
     <language>nl</language>
     <item>
-      <title>Plakboek 1.0</title>
-      <pubDate>Wed, 16 Dec 2026 16:15:27 +0100</pubDate>
-      <sparkle:version>1</sparkle:version>
-      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <title>Plakboek 1.1</title>
+      <pubDate>Fri, 18 Dec 2026 14:11:48 +0100</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<h2>Plakboek 1.0</h2>
+      <description><![CDATA[<h2>Plakboek 1.1</h2>
 <ul>
-<li>Onthoudt alles wat je kopieert: tekst, opgemaakte tekst, links, kleuren, afbeeldingen en bestanden.</li>
-<li>Paneel onderin je scherm met ⇧⌘V. Typ om te zoeken, kies met de pijltjes en plak met ↩ of ⌘1 tot ⌘9.</li>
-<li>Lijsten zoals Favorieten voor wat je vaak nodig hebt. Wachtwoorden worden overgeslagen.</li>
-<li>Werkt zichzelf bij: bij een nieuwe versie krijgt het icoon in de menubalk een rode stip.</li>
+<li>Het paneel ligt nu onderin over de volle breedte van je scherm, over het Dock heen.</li>
+<li>Klik op het icoon in de menubalk om meteen het paneel te openen. Het menu zit onder de rechtermuisknop.</li>
+<li>Een update of ontbrekende toestemming zie je als knop bovenin het paneel.</li>
+<li>Ruimere knoppen in het paneel, de instellingen en het welkomstscherm.</li>
 </ul>
 ]]></description>
-      <enclosure url="https://raw.githubusercontent.com/Dennis1584/Plakboek/main/Plakboek-1.0.zip" length="1703992" type="application/octet-stream" sparkle:edSignature="wmb+rUKf5HF8LYG2z0lcRySpWihRIwrVR9TWBUVa1W/vhekixy23nzWo5DGXb9gQmdDNvi8kjkbS3yFRG9+FCg=="/>
+      <enclosure url="https://raw.githubusercontent.com/Dennis1584/Plakboek/main/Plakboek-1.1.zip" length="1684814" type="application/octet-stream" sparkle:edSignature="2y0zjJhNLvCO9LBvx7HQELCXLwNTxzkCbV0mhYSaN3k3m4OCkiSnGIIkrEgE05RhgPANNgGitb05/DtshzcVDg=="/>
     </item>
   </channel>
 </rss>
