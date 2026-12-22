@@ -6,20 +6,23 @@
     <description>Updates voor Plakboek</description>
     <language>nl</language>
     <item>
-      <title>Plakboek 1.1</title>
-      <pubDate>Fri, 18 Dec 2026 14:11:48 +0100</pubDate>
-      <sparkle:version>2</sparkle:version>
-      <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+      <title>Plakboek 1.2</title>
+      <pubDate>Tue, 22 Dec 2026 11:50:26 +0100</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<h2>Plakboek 1.1</h2>
+      <description><![CDATA[<h2>Plakboek 1.2</h2>
 <ul>
-<li>Het paneel ligt nu onderin over de volle breedte van je scherm, over het Dock heen.</li>
-<li>Klik op het icoon in de menubalk om meteen het paneel te openen. Het menu zit onder de rechtermuisknop.</li>
-<li>Een update of ontbrekende toestemming zie je als knop bovenin het paneel.</li>
-<li>Ruimere knoppen in het paneel, de instellingen en het welkomstscherm.</li>
+<li>Direct plakken is betrouwbaarder: de tekst komt altijd in je app terecht en niet in het zoekveld.</li>
+<li>Opmaak uit Chrome en Google Docs blijft bewaard: vet, koppen, lijsten en links.</li>
+<li>Per ongeluk iets verwijderd? ⌘Z zet het terug zolang het paneel open is.</li>
+<li>⌘D zet een knipsel in Favorieten. Lijsten houden een vaste volgorde en je hernoemt ze in het paneel.</li>
+<li>Zoeken let niet meer op accenten: met “cafe” vind je ook “café”.</li>
+<li>Er is een reservekopie van je geschiedenis, voor als het bestand ooit beschadigd raakt.</li>
+<li>Nieuwe versies installeert Plakboek voortaan vanzelf als je hem even niet gebruikt. Uitzetten kan in de instellingen.</li>
 </ul>
 ]]></description>
-      <enclosure url="https://raw.githubusercontent.com/Dennis1584/Plakboek/main/Plakboek-1.1.zip" length="1684814" type="application/octet-stream" sparkle:edSignature="2y0zjJhNLvCO9LBvx7HQELCXLwNTxzkCbV0mhYSaN3k3m4OCkiSnGIIkrEgE05RhgPANNgGitb05/DtshzcVDg=="/>
+      <enclosure url="https://raw.githubusercontent.com/Dennis1584/Plakboek/main/Plakboek-1.2.zip" length="1791703" type="application/octet-stream" sparkle:edSignature="XcJtgCKGsrTTTmAYi696i+fLIEhqDK28kJkilo0QBWPf2w1v3JG+LqHb7luhT5R3vKWMyJd719B5ERILtdSQCQ=="/>
     </item>
   </channel>
 </rss>

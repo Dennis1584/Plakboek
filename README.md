@@ -6,13 +6,13 @@ Plakboek onthoudt alles wat je kopieert op je Mac, zodat je het later zo weer pl
 - **Zoeken** door gewoon te typen, ook op de naam van de app waarin je kopieerde.
 - **Plakken** met ↩, dubbelklik of ⌘1 tot ⌘9. Plakboek plakt meteen in de app waar je was.
 - **Zonder opmaak** plakken met ⇧↩.
-- **Lijsten** (zoals Favorieten) voor wat je vaak nodig hebt. Die blijven altijd bewaard. ⇥ wisselt van lijst.
-- **Voorbeeld** met Spatie, **kopiëren** met ⌘C, **verwijderen** met ⌘⌫.
-- Herkent tekst, opgemaakte tekst, links, kleuren, afbeeldingen en bestanden.
+- **Lijsten** (zoals Favorieten) voor wat je vaak nodig hebt. Die blijven altijd bewaard, in vaste volgorde. ⌘D zet een knipsel in Favorieten, ⇥ wisselt van lijst.
+- **Voorbeeld** met Spatie of ⌘Y, **kopiëren** met ⌘C, **verwijderen** met ⌘⌫ en **terugzetten** met ⌘Z.
+- Herkent tekst, opgemaakte tekst (ook uit Chrome en Google Docs), links, kleuren, afbeeldingen en bestanden.
 - **Privé:** alles blijft op je Mac. Wachtwoorden uit wachtwoordbeheerders worden overgeslagen, en je kunt apps uitsluiten.
 - Menubalk-icoon met je laatste knipsels en een pauzeknop.
 - Liquid Glass-ontwerp op macOS 26 en nieuwer.
-- Werkt zichzelf bij via GitHub.
+- Werkt zichzelf bij via GitHub. Nieuwe versies installeert hij vanzelf als je hem even niet gebruikt (uit te zetten in de instellingen).
 
 ## Wat je nodig hebt
 
